@@ -1,0 +1,12 @@
+---
+:id: 218907743
+:submitters:
+- :name: Aarav Chowdhary
+  :email: achowdhary9858@sdsu.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2023-12-09 03:46:07.825639000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2023-12-08 19:46:07.825639000 Z
+:status: processed
+:score: 200.0
